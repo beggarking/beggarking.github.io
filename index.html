@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이동현 포트폴리오</title>
+<meta name="description" content="경영학과 이동현의 웹 서비스 · 자동화 작업물">
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--ink:#1d1f23;--sub:#5d636d;--line:#e3e1da;--accent:#2457d6}
+@media (prefers-color-scheme:dark){:root{--bg:#121316;--card:#1b1d22;--ink:#eceef2;--sub:#a4abb6;--line:#2d3037;--accent:#8aaeff}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all}
+main{max-width:760px;margin:0 auto;padding:56px 20px 80px}
+h1{font-size:30px;line-height:1.35}
+h2{font-size:14px;color:var(--sub);margin:48px 0 14px}
+h3{font-size:20px}
+p{margin-top:8px}
+.sub{color:var(--sub)}
+article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:14px}
+dl{display:grid;grid-template-columns:64px 1fr;gap:6px 12px;margin-top:14px}
+dt{color:var(--sub);font-size:14px}
+.links{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px}
+a{color:var(--accent);font-weight:600}
+footer{margin-top:48px;color:var(--sub);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>생활 속 불편을<br>직접 만들어 해결합니다</h1>
+  <p class="sub">이동현 · 경영학과. AI 코딩 도구를 활용해 웹 서비스와 자동화를 만듭니다.</p>
+</header>
+
+<h2>대표 작업</h2>
+
+<article>
+  <h3>교만추 — 학생 소개팅 추천 앱</h3>
+  <p>누구를 걸렀고, 무엇에 몇 점을 줬고, 왜 1위인지 보여주는 추천 서비스</p>
+  <dl>
+    <dt>기능</dt><dd>100점 만점 매칭(관심사 40 · 가치관 40 · 생활 조건 20), 비중 조절 슬라이더, 레이더 차트, 커뮤니티, 채팅</dd>
+    <dt>설계</dt><dd>관심사를 6개 성향 축 벡터로 바꿔 코사인 유사도 계산. 다른 사용자에게 학번 · 실명 비공개, 비밀번호는 해시 저장</dd>
+    <dt>기술</dt><dd>HTML/JavaScript, Supabase, 로컬 LLM(Ollama), GitHub Pages</dd>
+  </dl>
+  <div class="links"><a href="https://beggarking.github.io/dating-match/">서비스 열기</a><a href="https://github.com/beggarking/dating-match">코드 보기</a></div>
+</article>
+
+<article>
+  <h3>교통대 생활 가이드</h3>
+  <p>학생들이 남긴 맛집 · 카페 · 숨은 장소 · 생활 꿀팁을 모은 비공식 가이드</p>
+  <dl>
+    <dt>기능</dt><dd>분류별 보기, 오타 · 초성 검색, 추천/비추천(방문자 브라우저에 저장), 정렬</dd>
+    <dt>설계</dt><dd>엑셀 파일만 고치면 사이트 데이터가 다시 만들어지는 구조</dd>
+    <dt>기술</dt><dd>HTML/CSS/JavaScript, Python, GitHub Pages</dd>
+  </dl>
+  <div class="links"><a href="https://beggarking.github.io/knut-guide/">서비스 열기</a><a href="https://github.com/beggarking/knut-guide">코드 보기</a></div>
+</article>
+
+<article>
+  <h3>아침 브리핑 자동 전송</h3>
+  <p>매일 아침 날씨와 간밤 미국 증시 요약을 카카오톡으로 받는 자동화</p>
+  <dl>
+    <dt>기능</dt><dd>매일 08:30 전송 예약, 원문 링크 버튼</dd>
+    <dt>설계</dt><dd>AI 요약이 실패하면 원본 데이터를 대신 전송. 인증 키는 GitHub Secrets에 보관</dd>
+    <dt>기술</dt><dd>Python, GitHub Actions, Gemini API, Kakao API</dd>
+  </dl>
+</article>
+
+<h2>다른 작업</h2>
+
+<article>
+  <h3>트롤리 딜레마</h3>
+  <p>10개의 딜레마에 답하고 다른 사람들의 선택 비율을 확인하는 게임</p>
+  <div class="links"><a href="https://beggarking.github.io/trolley-dilemma/">게임 열기</a><a href="https://github.com/beggarking/trolley-dilemma">코드 보기</a></div>
+</article>
+
+<article>
+  <h3>도서관 대출 · 강의실 예약 시스템</h3>
+  <p>바이브코딩 실기 과제. 대출 정지 · 예약 겹침 같은 규칙을 Python으로 구현하고 Flask 웹 화면을 연결했습니다.</p>
+</article>
+
+<footer><a href="https://github.com/beggarking">GitHub @beggarking</a></footer>
+</main>
+</body>
+</html>
